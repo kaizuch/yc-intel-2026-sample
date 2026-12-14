@@ -1,6 +1,6 @@
 ![Dataset Preview](cover_preview.png)
 
-# yc-intel-2026 — 500-Row Preview (11% Sample)
+# Y Combinator Startups Live Intelligence (Q4 2026) — 500-Row Preview (11% Sample)
 
 > **Preview Notice:** This public repository contains **500 rows (~11%)** audited in **December 2026** across **28 structured columns**.  
 > 👉 **[Unlock All 4,374 Audited Records (CSV + Formatted Excel + SQLite + Data Dictionary) — $39](https://payhip.com/b/B6xkQ)**
